@@ -9,7 +9,7 @@
 ## Integrantes
 
 - André Magalhães (and3773 - am5523793@gmail.com)
-- Samuel Amaral (Usuário GitHub - E-mail GitHub)
+- Samuel Amaral (samukjacinto - samuelamaraljobs@gmail.com)
 
 ## Professor
 
