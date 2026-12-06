@@ -1,0 +1,189 @@
+[
+  {
+    "id": "KCatr88oqoPX58tkDrjFfFTTGnx2",
+    "name": "Karen",
+    "nameLower": "karen",
+    "createdAt": "2026-12-06T21:22:57.780Z",
+    "score": 340,
+    "wins": 10,
+    "gamesPlayed": 15,
+    "draws": 3,
+    "losses": 2
+  },
+  {
+    "id": "FMBxn1J4YCgq13moCreD0g2JFY23",
+    "name": "Olivia",
+    "nameLower": "olivia",
+    "losses": 0,
+    "createdAt": "2026-12-06T21:23:05.917Z",
+    "score": 330,
+    "wins": 15,
+    "gamesPlayed": 17,
+    "draws": 2
+  },
+  {
+    "id": "rLalhCZskuZVP411HMoqD3XHVHF3",
+    "name": "Eduarda",
+    "nameLower": "eduarda",
+    "createdAt": "2026-12-06T21:22:46.270Z",
+    "score": 280,
+    "wins": 8,
+    "gamesPlayed": 21,
+    "draws": 2,
+    "losses": 11
+  },
+  {
+    "id": "lpmVZ138iPesCtARiEi4jEpqSg83",
+    "name": "Paulo_X",
+    "nameLower": "paulo_x",
+    "draws": 0,
+    "createdAt": "2026-12-06T21:23:08.118Z",
+    "score": 273,
+    "wins": 7,
+    "gamesPlayed": 13,
+    "losses": 6
+  },
+  {
+    "id": "Cx9qOCDaE9adoWhhp7e4DEVdqgg2",
+    "name": "Davi",
+    "nameLower": "davi",
+    "createdAt": "2026-12-06T21:22:44.226Z",
+    "score": 259,
+    "wins": 7,
+    "gamesPlayed": 16,
+    "draws": 4,
+    "losses": 5
+  },
+  {
+    "id": "LyevzfVcpgc9HtjWWrXUFPvBIA62",
+    "name": "Carla O",
+    "nameLower": "carla o",
+    "createdAt": "2026-12-06T21:22:41.959Z",
+    "score": 228,
+    "wins": 6,
+    "gamesPlayed": 14,
+    "draws": 4,
+    "losses": 4
+  },
+  {
+    "id": "AmVbjNSXdPVxUcxfyahJ7N9Iujn1",
+    "name": "Isis",
+    "nameLower": "isis",
+    "createdAt": "2026-12-06T21:22:54.084Z",
+    "score": 200,
+    "wins": 10,
+    "gamesPlayed": 20,
+    "draws": 1,
+    "losses": 9
+  },
+  {
+    "id": "3kLZaETe90NIDyYMsaWwLZDLcQR2",
+    "name": "Ana_Velha",
+    "nameLower": "ana_velha",
+    "createdAt": "2026-12-06T21:22:37.423Z",
+    "score": 171,
+    "wins": 9,
+    "gamesPlayed": 17,
+    "draws": 5,
+    "losses": 3
+  },
+  {
+    "id": "o1J7EKs5UHNvFp5SWcFreivmU5D3",
+    "name": "BrunoX",
+    "nameLower": "brunox",
+    "createdAt": "2026-12-06T21:22:39.911Z",
+    "score": 168,
+    "wins": 8,
+    "gamesPlayed": 18,
+    "draws": 1,
+    "losses": 9
+  },
+  {
+    "id": "7wFyUCpNRXcxi1Lm3EsqvQGZHoO2",
+    "name": "Nico",
+    "nameLower": "nico",
+    "draws": 0,
+    "createdAt": "2026-12-06T21:23:03.966Z",
+    "score": 93,
+    "wins": 3,
+    "gamesPlayed": 8,
+    "losses": 5
+  },
+  {
+    "id": "DIRR3JWg3ga18e02IthsQbInbHx1",
+    "name": "Joao_Pedro",
+    "nameLower": "joao_pedro",
+    "createdAt": "2026-12-06T21:22:55.974Z",
+    "score": 93,
+    "wins": 3,
+    "gamesPlayed": 12,
+    "draws": 2,
+    "losses": 7
+  },
+  {
+    "id": "WhjXDI9DZWaqilGNMlVZUqmXhYy2",
+    "name": "Gabi",
+    "nameLower": "gabi",
+    "createdAt": "2026-12-06T21:22:50.274Z",
+    "score": 76,
+    "wins": 4,
+    "gamesPlayed": 13,
+    "draws": 1,
+    "losses": 8
+  },
+  {
+    "id": "7FmQVwWpYJOrffwTH8JSFDzEv1n2",
+    "name": "Lucas O",
+    "nameLower": "lucas o",
+    "createdAt": "2026-12-06T21:22:59.854Z",
+    "score": 75,
+    "wins": 5,
+    "gamesPlayed": 11,
+    "draws": 4,
+    "losses": 2
+  },
+  {
+    "id": "It1Y30CPBZOXm4W4oIPuX3pRmrC3",
+    "name": "andrelmga",
+    "nameLower": "andrelmga",
+    "losses": 0,
+    "createdAt": "2026-12-06T21:19:25.186Z",
+    "wins": 2,
+    "score": 65,
+    "gamesPlayed": 4,
+    "draws": 2
+  },
+  {
+    "id": "BhS2Y8To1xeWk1xfJLyoOAQMaIs1",
+    "name": "Marina",
+    "nameLower": "marina",
+    "createdAt": "2026-12-06T21:23:02.007Z",
+    "score": 60,
+    "wins": 5,
+    "gamesPlayed": 17,
+    "draws": 1,
+    "losses": 11
+  },
+  {
+    "id": "gBQbBidpTsZawb26XhX5TFhKLVX2",
+    "name": "Heitor",
+    "nameLower": "heitor",
+    "createdAt": "2026-12-06T21:22:52.236Z",
+    "score": 56,
+    "wins": 2,
+    "gamesPlayed": 9,
+    "draws": 5,
+    "losses": 2
+  },
+  {
+    "id": "kR2KMSAn0bWOG92PSd30CdsggTF3",
+    "name": "Felipe_99",
+    "nameLower": "felipe_99",
+    "draws": 0,
+    "createdAt": "2026-12-06T21:22:48.419Z",
+    "score": 48,
+    "wins": 4,
+    "gamesPlayed": 11,
+    "losses": 7
+  }
+]
