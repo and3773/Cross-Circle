@@ -1,0 +1,54 @@
+rules_version = '2';
+
+// Regras de segurança do Cross & Circle.
+// Publique em: Console do Firebase > Firestore Database > Regras.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // Reserva de nomes de jogador (garante nomes únicos).
+    match /usernames/{name} {
+      allow get: if true;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // Perfis: qualquer jogador logado lê (ranking); só o dono altera o próprio.
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.auth.uid == uid
+        && request.resource.data.score == 0;
+      allow update: if signedIn()
+        && request.auth.uid == uid
+        && request.resource.data.name == resource.data.name
+        && request.resource.data.score >= resource.data.score
+        && request.resource.data.score - resource.data.score <= 100;
+      allow delete: if false;
+    }
+
+    // Partidas multiplayer.
+    match /matches/{matchId} {
+      allow read: if signedIn()
+        && (resource.data.status == 'open' || request.auth.uid in resource.data.players);
+
+      allow create: if signedIn()
+        && request.resource.data.createdBy == request.auth.uid
+        && request.auth.uid in request.resource.data.players;
+
+      // Jogadores da partida atualizam; qualquer um pode entrar numa partida aberta como O.
+      allow update: if signedIn()
+        && (request.auth.uid in resource.data.players
+          || (resource.data.status == 'open'
+              && request.resource.data.playerO.uid == request.auth.uid
+              && request.auth.uid in request.resource.data.players));
+
+      allow delete: if signedIn()
+        && resource.data.createdBy == request.auth.uid
+        && resource.data.status == 'open';
+    }
+  }
+}
