@@ -1,8 +1,3 @@
-// Inteligência artificial do modo solo.
-// Fácil: joga quase sempre ao acaso (mas aproveita uma vitória imediata às vezes).
-// Médio: mistura jogadas ótimas com jogadas aleatórias.
-// Difícil: minimax com poda alfa-beta, com pequena chance de erro para ser vencível.
-
 import { checkWinner, emptyCells, getWinningLines, other } from './logic';
 
 export const DIFFICULTIES = {
@@ -22,7 +17,7 @@ function findImmediate(board, size, symbol) {
   return null;
 }
 
-// Heurística usada quando a busca é cortada por profundidade (tabuleiro 4x4).
+
 function evaluate(board, size, ai) {
   const human = other(ai);
   let score = 0;
@@ -39,7 +34,7 @@ function evaluate(board, size, ai) {
   return score;
 }
 
-// Ordena jogadas do centro para as bordas: melhora a poda alfa-beta.
+
 function orderedMoves(board, size) {
   const c = (size - 1) / 2;
   return emptyCells(board).sort((p, q) => {
@@ -109,14 +104,14 @@ export function computeAiMove(board, size, ai, difficulty = 'medium') {
   }
 
   if (difficulty === 'easy') {
-    // Mesmo no fácil, às vezes aproveita uma vitória óbvia.
+  
     const win = findImmediate(board, size, ai);
     if (win !== null && Math.random() < 0.5) return win;
   }
   return randomOf(cells);
 }
 
-// ---------- Pontuação ----------
+
 
 const BASE_POINTS = { easy: 10, medium: 25, hard: 50 };
 export const MULTIPLAYER_WIN_POINTS = 30;
