@@ -20,17 +20,4 @@
 
 <img width="380" height="361" alt="image" src="https://github.com/user-attachments/assets/1c11091c-d332-4e9f-8695-bbd0aaac3929" />
 
-# Documentação
-
-<a href="docs/README.md"> Documentação </a>
-
-
-# Apresentação
-
-<a href="presentation/README.md"> Apresentação </a>
-
-
-# Código
-
-<a href="src/README.md"> Código Fonte</a>
 
